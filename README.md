@@ -30,6 +30,7 @@ Mon projet de fin d'études applique le machine learning à la détection d'intr
 **[Détection d'intrusions réseau par machine learning (IDS)](https://github.com/Samakoun-Dev/ids-nsl-kdd)**
 
 Projet de fin d'études : comparaison de Random Forest, KNN, SVM et MLP sur NSL-KDD, avec une interface Tkinter.
+
 `Python` `scikit-learn` `Cybersécurité`
 
 Les travaux pratiques du Bachelor 3 (réseaux, systèmes, sécurité) seront ajoutés au fil de l'année.
