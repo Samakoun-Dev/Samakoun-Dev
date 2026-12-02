@@ -1,6 +1,7 @@
 # Samakoun Kamissoko
 
 **Étudiant en Bachelor 3 Administrateur systèmes, réseaux et cybersécurité, IMIE Paris**
+
 Je recherche une **alternance** (ou un stage) en administration systèmes, réseaux et cybersécurité.
 
 🌐 [Portfolio](https://samakoun-dev.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/samakoun-kamissoko-a25248355)
@@ -27,6 +28,7 @@ Mon projet de fin d'études applique le machine learning à la détection d'intr
 
 ## Projet à la une
 **[Détection d'intrusions réseau par machine learning (IDS)](https://github.com/Samakoun-Dev/ids-nsl-kdd)**
+
 Projet de fin d'études : comparaison de Random Forest, KNN, SVM et MLP sur NSL-KDD, avec une interface Tkinter.
 `Python` `scikit-learn` `Cybersécurité`
 
